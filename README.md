@@ -37,7 +37,7 @@ Drag your folder in, get a clear report in seconds. Native Windows 11 interface.
 | **One-click "Generate missing manifests"** | ❌ | ✅ |
 | Free updates | ✅ | ✅ |
 
-👉 **Get the Pro version:** [your-gumroad-link-here]
+👉 **Get the Pro version:** [aymanediscord.gumroad.com/l/fivem-config-doctor](https://aymanediscord.gumroad.com/l/fivem-config-doctor)
 
 ## How to use
 
@@ -98,7 +98,7 @@ Glissez votre dossier, obtenez un rapport clair en quelques secondes. Interface 
 | **Génération des manifests manquants en un clic** | ❌ | ✅ |
 | Mises à jour gratuites | ✅ | ✅ |
 
-👉 **Obtenir la version Pro :** [votre-lien-gumroad-ici]
+👉 **Obtenir la version Pro :** [aymanediscord.gumroad.com/l/fivem-config-doctor](https://aymanediscord.gumroad.com/l/fivem-config-doctor)
 
 ## Comment l'utiliser
 
