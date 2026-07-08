@@ -1,4 +1,5 @@
-# FiveM Config Doctor
+# <img src="assets/logo.png" width="48" height="48" align="center" /> FiveM Config Doctor
+
 
 **Scan your FiveM `resources` folder and instantly find the config errors that stop your server from booting — missing manifests, broken dependencies, missing files, and more.**
 
@@ -63,7 +64,7 @@ Found a bug or a false positive? Open an [issue](../../issues) with your manifes
 ---
 ---
 
-# 🇫🇷 FiveM Config Doctor (FR)
+# <img src="assets/logo.png" width="48" height="48" align="center" /> 🇫🇷 FiveM Config Doctor (FR)
 
 **Scannez votre dossier `resources` FiveM et trouvez instantanément les erreurs de config qui empêchent votre serveur de démarrer — manifests manquants, dépendances cassées, fichiers introuvables, et plus.**
 
