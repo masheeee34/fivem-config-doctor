@@ -5,8 +5,8 @@
 
 Drag your folder in, get a clear report in seconds. Native Windows 11 interface. No install, single `.exe`.
 
-![FiveM Config Doctor Scan Screen](assets/screenshot1.png)
-![FiveM Config Doctor Settings Screen](assets/screenshot2.png)
+![FiveM Config Doctor Scan Screen](assets/cover_1_scan.png)
+![FiveM Config Doctor Settings Screen](assets/cover_2_results.png)
 
 > 🇫🇷 *Version française plus bas — [aller à la version FR](#-fivem-config-doctor-fr)*
 
@@ -70,8 +70,8 @@ Found a bug or a false positive? Open an [issue](../../issues) with your manifes
 
 Glissez votre dossier, obtenez un rapport clair en quelques secondes. Interface Windows 11 native. Aucune installation, un seul `.exe`.
 
-![Interface Scan](assets/screenshot1.png)
-![Interface Parametres](assets/screenshot2.png)
+![Interface Scan](assets/cover_1_scan.png)
+![Interface Parametres](assets/cover_2_results.png)
 
 ## Ce que l'outil détecte
 
