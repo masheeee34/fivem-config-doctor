@@ -1,0 +1,12 @@
+# Ignore everything by default
+*
+
+# Keep this gitignore file
+!.gitignore
+
+# Keep bilingue README.md
+!README.md
+
+# Keep screenshots in assets
+!assets/
+!assets/**
